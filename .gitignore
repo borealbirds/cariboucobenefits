@@ -42,6 +42,12 @@ vignettes/*.pdf
 
 # pkgdown site
 docs/
+bam_species/
+biodiversity/
+inputs/
+manual_and_example_setups/
+other_layers/
+output/
 
 # translation temp files
 po/*~

@@ -1,0 +1,7 @@
+Metric,PropPopIn,PercentPop,InOut,Group
+CAZ,0.06970327,6.970327,In,BorForest
+ABF,0.1592724,15.92724,In,BorForest
+Overlap,0.05143394,5.143394,In,BorForest
+CAZ,0.1180445,11.80445,Out,BorForest
+ABF,0.09697124,9.697124,Out,BorForest
+Overlap,0.08139307,8.139307,Out,BorForest
